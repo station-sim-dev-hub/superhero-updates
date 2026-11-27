@@ -1,0 +1,184 @@
+Super Hero - Third-Party Sound and Music Notices
+
+This file carries the attribution and provenance for third-party audio in the
+Super Hero Android game. The in-game about screen shows only the line:
+  تم تأليفه بواسطة المطور
+The CC BY licenses below require attribution; it lives here in the repository,
+by decision of the game author (2026-11-27).
+
+Processing honesty note: runtime audio was converted to mono MP3; silence was
+trimmed only outside the full sound event; level and short edge fades were
+applied; engine excerpts repeat while manually moving and are not certified
+seamless loops. These sounds are independent recordings/designs, not official
+superhero or vehicle equipment recordings.
+
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
+- "Energy Release" by nightcraftsounds
+  https://freesound.org/people/nightcraftsounds/sounds/266169/
+  used as: grenade.mp3
+- "" by nightcraftsounds
+  https://freesound.org/people/nightcraftsounds/sounds/266169/
+  used as: weapon6.mp3 / weapon7.mp3 / weapon8.mp3
+- "Ford Transit Traffic Lights.wav by LG" by LG
+  https://freesound.org/people/LG/sounds/56622/
+  used as: ambulance_move.mp3
+- "Minibus_Drive-bys_EXT by Aldergrove_Studios" by Aldergrove_Studios
+  https://freesound.org/people/Aldergrove_Studios/sounds/505518/
+  used as: fire_move.mp3
+- "Webshooting sound effect" by coltptrhun
+  https://freesound.org/people/coltptrhun/sounds/609198/
+  used as: web_shot.mp3
+- "Heroic Age" by Kevin MacLeod (incompetech.com)
+  https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100884
+  used as: music.mp3
+  note: licensed replacement heroic music, not the Superman film theme; level
+  adjusted, short fade at start and end, converted to mono for the game.
+
+CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/):
+- "Van Sliding Door" by Daniel Simion
+  https://soundbible.com/2212-Van-Sliding-Door.html
+  used as: plane_door_close.mp3
+
+CC0 (https://creativecommons.org/publicdomain/zero/1.0/):
+- "GASP_Chimes_Success_2.wav" by Rob_Marion
+  https://freesound.org/people/Rob_Marion/sounds/541981/
+  used as: rescue.mp3
+- "CLARKS BIG Punches Hits Impacts" by cryanrautha
+  https://freesound.org/people/cryanrautha/sounds/369326/
+  used as: punch.mp3
+- "Boeing737 cockpit interior" by vinjatovix
+  https://freesound.org/people/vinjatovix/sounds/178451/
+  used as: plane.mp3
+- "HondaCRV interior loop" by AndrewAlexander
+  https://freesound.org/people/AndrewAlexander/sounds/369053/
+  used as: car_idle.mp3
+- "Car acceleration inside" by billgrip
+  https://freesound.org/people/billgrip/sounds/490849/
+  used as: car_moving.mp3
+- "" by BenDrain
+  https://freesound.org/people/BenDrain/sounds/488057/
+  used as: car_door_open.mp3
+- "" by BenDrain
+  https://freesound.org/people/BenDrain/sounds/488052/
+  used as: car_door_close.mp3
+- "" by qubodup
+  https://freesound.org/people/qubodup/sounds/187767/
+  used as: plane_cannon.mp3
+- "" by Spencer_Eisenhauer
+  https://freesound.org/people/Spencer_Eisenhauer/sounds/611829/
+  used as: plane_door_open.mp3 / plane_door_close.mp3
+- "Car sliding door, opening" by Joseph SARDIN
+  https://bigsoundbank.com/car-sliding-door-opening-s1510.html
+  used as: plane_door_open.mp3
+- "motorcycle dirt bike motocross onboard lav idle take off accelerate decelerate various speeds revs gear changes.wav" by kyles
+  https://freesound.org/people/kyles/sounds/450019/
+  used as: motorcycle_launch.wav; motorcycle_repeat.wav
+- "MODEM_2.aif" by G_M_D_THREE
+  https://freesound.org/people/G_M_D_THREE/sounds/454650/
+  used as: radio_connection.mp3
+- "Police Radio Chirp" by jimmefer
+  used as: radio_short.mp3
+- "Computer keyboard excerpts with discrete input beep" by Joseph SARDIN, BigSoundBank229; original beep
+  used as: decoder_input_1.mp3,decoder_input_2.mp3,decoder_input_3.mp3
+- "Engine Idle" by microman502
+  used as: car_idle.mp3
+- "Minigun by Breviceps" by Breviceps
+  https://freesound.org/people/Breviceps/sounds/557595/
+  used as: plane_cannon.mp3
+- "Big Punch with whoosh by Paul368" by Paul368
+  https://freesound.org/s/322250/
+  used as: super_punch.mp3
+- "Tank Shots by qubodup" by qubodup
+  https://freesound.org/people/qubodup/sounds/239135/
+  used as: tank_cannon.mp3
+- "t26_moving_01.wav by greatmganga" by greatmganga
+  https://freesound.org/s/329800/
+  used as: tank_move.mp3
+- "Ford 115 T350 - Engine from interior by Sadiquecat" by Sadiquecat
+  https://freesound.org/people/Sadiquecat/sounds/819017/
+  used as: ambulance_idle.mp3
+- "Car acceleration inside by billgrip" by billgrip
+  https://freesound.org/people/billgrip/sounds/490849/
+  used as: police_move.mp3
+- "Open a Entrance Door with a Key" by Joseph SARDIN
+  https://bigsoundbank.com/open-a-entrance-door-with-a-key-s1320.html
+  used as: house_key.mp3
+- "Elevator ding at Arenco Tower, Dubai" by qd42
+  https://freesound.org/people/qd42/sounds/539574/
+  used as: elevator_arrival.mp3
+- "Teleport" by Fupicat
+  https://freesound.org/people/Fupicat/sounds/538154/
+  used as: omnitrix_activate.mp3
+- "Transformation Sound-Full-1" by CAT-FOX_ALEX
+  https://freesound.org/people/CAT-FOX_ALEX/sounds/845487/
+  used as: omnitrix_transform.mp3
+
+unspecified:
+- "Short laser gun shot"
+  https://assets.mixkit.co/active_storage/sfx/1670/1670-preview.mp3
+  used as: weapon0.mp3
+- "Laser cannon shot"
+  https://assets.mixkit.co/active_storage/sfx/1678/1678-preview.mp3
+  used as: weapon1.mp3
+- "Laser weapon shot"
+  https://assets.mixkit.co/active_storage/sfx/1681/1681-preview.mp3
+  used as: weapon2.mp3
+- "Sci-fi battle laser shots"
+  https://assets.mixkit.co/active_storage/sfx/2783/2783-preview.mp3
+  used as: weapon3.mp3
+- "Laser game whip"
+  https://assets.mixkit.co/active_storage/sfx/1514/1514-preview.mp3
+  used as: weapon4.mp3
+- "Retro video game bubble laser"
+  https://assets.mixkit.co/active_storage/sfx/277/277-preview.mp3
+  used as: weapon5.mp3
+- "City traffic background ambience"
+  https://assets.mixkit.co/active_storage/sfx/2930/2930-preview.mp3
+  used as: city.mp3
+- "Light rain loop"
+  https://assets.mixkit.co/active_storage/sfx/2393/2393-preview.mp3
+  used as: rain.mp3
+- "Train Automatic Door Opening" by Chrysalyn
+  https://cdn.pixabay.com/audio/2026/09/22/audio_fc2f75fe44.mp3
+  used as: door_open.mp3 and door_close.mp3
+- "Original Super Hero radio performances"
+  used as: radio_*.mp3 except radio_short.mp3
+- "Original short manual-decoder completion tone" by Original game synthesis
+  used as: decoder_success.mp3
+- "Original inquiry variants,12 clips"
+  used as: radio_ask_*_v1.mp3,radio_ask_*_v2.mp3
+- "Manual-entry gate warnings replacing automatic-wait instructions"
+  used as: radio_batman_gate_ar.mp3,radio_superman_gate_ar.mp3,radio_batman_gate_en.mp3,radio_superman_gate_en.mp3
+- "User-supplied movement recording C8"
+  used as: car_moving.mp3
+- ""
+  used as: radio_ally_coming_*.mp3,radio_interview_*.mp3,radio_police_*.mp3
+
+Original procedural synthesis:
+- ""
+  used as: device_mission.mp3 / device_recall.mp3 / hero_*.mp3
+
+Original synthesis, no third-party sample:
+- "S1 original trap scanner pulse" by Original procedural sound for this game
+  used as: scanner.wav
+
+Free project reuse:
+- "PB1 original short purchase-success beep" by Original project synthesis
+  used as: purchase.mp3
+- "FR1 original electronic family-report receiver alert" by Original project synthesis
+  used as: family_receiver.mp3
+- "Original crystalline pulse"
+  used as: weapon9.mp3
+- "Original polar wave"
+  used as: weapon10.mp3
+
+Original freely reusable project synthesis, no third-party sample:
+- "PR1 original project synthesis"
+  used as: police_receiver.mp3
+
+Additional provenance notes:
+- door_open.mp3 and door_close.mp3: Pixabay content; AI-generated train-door sound used as the police car door. Labelled here for honesty; not presented as a real police car recording. (AI-generated)
+- plane_cannon.mp3: Real cannon, not aircraft-specific; full approved event
+- plane_door_open.mp3 / plane_door_close.mp3: Generic metal door fallback, not real aircraft. Exact A/B midpoint split accepted by user23:24 after audition, not independent semantic certification.
+- device_mission.mp3 / device_recall.mp3 / hero_*.mp3: Approved space-packet pairR2_10 and shared-role hero12; no outside recordings
+- car_moving.mp3: Original authorship/reuse rights not independently verified. Earlier uploader claimed NFS/GTA origin, not authenticated. Not labelled freely licensed or independent recording. Private requested game transformation. Author decided 2026-11-27 to keep this sound unchanged and distribute the build publicly via GitHub.
